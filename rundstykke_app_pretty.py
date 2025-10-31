@@ -74,7 +74,7 @@ st.markdown(
 # ------------------------
 # Constants (with optional override in sidebar)
 # ------------------------
-st.markdown('<div class="app-header">🥐 Methbag Kalkulator</div>', unsafe_allow_html=True)
+st.markdown('<div class="app-header">🧪 Methbag Kalkulator</div>', unsafe_allow_html=True)
 st.markdown('<div class="app-sub">Regn ut pris ut fra antall – eller hvor mange Methbags du får for penger i NOK / Skitne.</div>', unsafe_allow_html=True)
 
 with st.sidebar:
